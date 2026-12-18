@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 17,
-  "versionName": "0.1.7",
-  "publishedAt": "2026-12-18T15:15:30Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.1.7/s3port-0.1.7-arm64.apk",
+  "versionCode": 18,
+  "versionName": "0.1.8",
+  "publishedAt": "2026-12-18T18:23:56Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.1.8/s3port-0.1.8-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.1.7",
-  "sha256": "3a36693086eea4831a652a1449db1e4961c3c3b863fd4f3884f39bb3a50d67f6",
-  "sizeBytes": 59844352,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.1.8",
+  "sha256": "432b7b717fc7a39e9d24bc0169ec2881a8224f78537626a747b42c37113beac0",
+  "sizeBytes": 59877120,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Встроенный загрузчик файлов игры прямо внутри лаунчера (без XAPK и сторонних установщиков!)\n- Фоновая загрузка (Foreground Service) чанками по 128 МБ с паузой, докачкой по HTTP Range, проверкой SHA-256 и экономией памяти (6,5 ГБ вместо 13 ГБ)\n- Поддержка облачного конфига серверов content.json с зеркалами\n- Исправлена автоподстановка пробелов клавиатурой в полях URL",
-  "notesEn": "- Built-in in-launcher game file downloader (no XAPK installer required)\n- Background Foreground Service downloading 128 MiB chunks with pause/resume (HTTP Range), SHA-256 verification, and zero 2x disk overhead (~6.5 GB needed instead of 13 GB)\n- Cloud content.json mirror feed support\n- Fixed keyboard URI inputType for custom server URL fields",
-  "notes": "- Встроенный загрузчик файлов игры прямо внутри лаунчера (без XAPK и сторонних установщиков!)\n- Фоновая загрузка (Foreground Service) чанками по 128 МБ с паузой, докачкой по HTTP Range, проверкой SHA-256 и экономией памяти (6,5 ГБ вместо 13 ГБ)\n- Поддержка облачного конфига серверов content.json с зеркалами\n- Исправлена автоподстановка пробелов клавиатурой в полях URL"
+  "notesRu": "- Модульные дополнения и каталоги (.s3dlc): все 11 EP и 9 SP можно скачивать по одному прямо в лаунчере, включать, отключать тумблером и удалять как моды без распаковки\n- Мульти-монтирование в C-движке (zipmount + readcache) и полная синхронизация реестра Sims 3 с чистой очисткой отключённых паков\n- Витрина «Дополнения (EP/SP)» во вкладке «Моды» с прогрессом докачки, паузой, советником по 32-bit ОЗУ и оффлайн-импортом .s3dlc\n- Совместимость модов автоматически учитывает включённые модульные дополнения",
+  "notesEn": "- Modular Expansion & Stuff Packs (.s3dlc): download, toggle on/off and remove any of the 11 EPs and 9 SPs inside the launcher with zero unpacking\n- Multi-archive C engine VFS (zipmount + per-FD readcache isolation) and exact Steam/Retail registry sync with automatic cleanup on disable\n- Expansions (EP/SP) storefront with resumable chunked downloads, RAM load advisor and offline .s3dlc import\n- Mod compatibility engine automatically recognizes enabled modular packs",
+  "notes": "- Модульные дополнения и каталоги (.s3dlc): все 11 EP и 9 SP можно скачивать по одному прямо в лаунчере, включать, отключать тумблером и удалять как моды без распаковки\n- Мульти-монтирование в C-движке (zipmount + readcache) и полная синхронизация реестра Sims 3 с чистой очисткой отключённых паков\n- Витрина «Дополнения (EP/SP)» во вкладке «Моды» с прогрессом докачки, паузой, советником по 32-bit ОЗУ и оффлайн-импортом .s3dlc\n- Совместимость модов автоматически учитывает включённые модульные дополнения"
 }
