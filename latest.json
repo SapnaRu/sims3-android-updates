@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 18,
-  "versionName": "0.1.8",
-  "publishedAt": "2026-12-18T18:23:56Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.1.8/s3port-0.1.8-arm64.apk",
+  "versionCode": 20,
+  "versionName": "0.2-alpha",
+  "publishedAt": "2026-12-18T19:55:45Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.2-alpha/s3port-0.2-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.1.8",
-  "sha256": "432b7b717fc7a39e9d24bc0169ec2881a8224f78537626a747b42c37113beac0",
-  "sizeBytes": 59877120,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.2-alpha",
+  "sha256": "f1ce4453affdb0b50228a1f10553af62c09376db7676542c96bd4d209f818177",
+  "sizeBytes": 60140282,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Модульные дополнения и каталоги (.s3dlc): все 11 EP и 9 SP можно скачивать по одному прямо в лаунчере, включать, отключать тумблером и удалять как моды без распаковки\n- Мульти-монтирование в C-движке (zipmount + readcache) и полная синхронизация реестра Sims 3 с чистой очисткой отключённых паков\n- Витрина «Дополнения (EP/SP)» во вкладке «Моды» с прогрессом докачки, паузой, советником по 32-bit ОЗУ и оффлайн-импортом .s3dlc\n- Совместимость модов автоматически учитывает включённые модульные дополнения",
-  "notesEn": "- Modular Expansion & Stuff Packs (.s3dlc): download, toggle on/off and remove any of the 11 EPs and 9 SPs inside the launcher with zero unpacking\n- Multi-archive C engine VFS (zipmount + per-FD readcache isolation) and exact Steam/Retail registry sync with automatic cleanup on disable\n- Expansions (EP/SP) storefront with resumable chunked downloads, RAM load advisor and offline .s3dlc import\n- Mod compatibility engine automatically recognizes enabled modular packs",
-  "notes": "- Модульные дополнения и каталоги (.s3dlc): все 11 EP и 9 SP можно скачивать по одному прямо в лаунчере, включать, отключать тумблером и удалять как моды без распаковки\n- Мульти-монтирование в C-движке (zipmount + readcache) и полная синхронизация реестра Sims 3 с чистой очисткой отключённых паков\n- Витрина «Дополнения (EP/SP)» во вкладке «Моды» с прогрессом докачки, паузой, советником по 32-bit ОЗУ и оффлайн-импортом .s3dlc\n- Совместимость модов автоматически учитывает включённые модульные дополнения"
+  "notesRu": "- Загрузка самой игры (~6,2 ГБ) прямо внутри лаунчера с паузой, докачкой и проверкой SHA-256 (без XAPK)\n- Все 20 дополнений и каталогов (11 EP + 9 SP) как модули .s3dlc: скачиваются по одному, включаются тумблером и удаляются как моды\n- Облачные автообновления APK через GitHub прямо в лаунчере\n- Ускорение загрузок, сохранений и FPS (64 МБ кэш OBB, оптимизация Mono, 1080p-кап для 3K-планшетов, фикс TileSafe и обновлённый бенчмарк)\n- Чит-меню Shift+клик (кнопка ⇧ Shift в HUD + проброс физ. клавиатур) и естественная камера «Как карта» с настройкой скорости\n- Умный сканер «Из Загрузок» (Выбрать все / Снять все / Только новые / ✓ Уже есть), поиск по модам и DLC, новая уютная иконка и обновлённый лаунчер",
+  "notesEn": "- Built-in resumable base game downloader (~6.2 GB, SHA-256 verified) right inside the launcher\n- All 20 Expansion & Stuff Packs (11 EP + 9 SP) as toggleable, removable .s3dlc modules with zero unpacking\n- GitHub Cloud OTA APK updates directly in the launcher\n- Faster loading/saving & higher FPS (64 MB OBB cache, Mono optimizations, 1080p render cap for 3K tablets, TileSafe guard & upgraded benchmark)\n- Shift+Click cheats (on-screen ⇧ Shift toggle + full hardware keyboard forwarding) and natural map-style camera panning with speed control\n- Smart Downloads mod scanner (Select All / Clear All / Only New / Already Installed), Mods & DLC search, new cozy Adaptive Icon & polished launcher UI",
+  "notes": "- Загрузка самой игры (~6,2 ГБ) прямо внутри лаунчера с паузой, докачкой и проверкой SHA-256 (без XAPK)\n- Все 20 дополнений и каталогов (11 EP + 9 SP) как модули .s3dlc: скачиваются по одному, включаются тумблером и удаляются как моды\n- Облачные автообновления APK через GitHub прямо в лаунчере\n- Ускорение загрузок, сохранений и FPS (64 МБ кэш OBB, оптимизация Mono, 1080p-кап для 3K-планшетов, фикс TileSafe и обновлённый бенчмарк)\n- Чит-меню Shift+клик (кнопка ⇧ Shift в HUD + проброс физ. клавиатур) и естественная камера «Как карта» с настройкой скорости\n- Умный сканер «Из Загрузок» (Выбрать все / Снять все / Только новые / ✓ Уже есть), поиск по модам и DLC, новая уютная иконка и обновлённый лаунчер"
 }
