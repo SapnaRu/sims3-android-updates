@@ -1,9 +1,14 @@
 {
   "schemaVersion": 1,
-  "status": "pending_server",
-  "maintenanceMessageRu": "Сервер загрузки игры готовится к запуску. Пока можно установить игру локально (OBB / папка) из канала @Sims_android.",
-  "maintenanceMessageEn": "Game download server is being prepared. You can install the game locally (OBB / folder) in the meantime.",
-  "mirrors": [],
+  "status": "online",
+  "maintenanceMessageRu": "",
+  "maintenanceMessageEn": "",
+  "mirrors": [
+    {
+      "name": "Arch Main",
+      "baseUrl": "https://31-40-37-54.sslip.io/s3content"
+    }
+  ],
   "baseGame": {
     "id": "base",
     "version": 1,
