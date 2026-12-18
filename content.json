@@ -367,5 +367,188 @@
         "sha256": "5c72c7f456a78def42dae7429451b0927f0f3af89996df4ba97a2c163dbfc42a"
       }
     ]
-  }
+  },
+  "dlcPacks": [
+    {
+      "id": "EP3",
+      "version": 1,
+      "fileName": "EP3.s3dlc",
+      "totalBytes": 1514827922,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep3/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "4e917824766418301e12a614abee891d4eb60187ba3e81b556e4233e71a6f91c"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep3/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "38f204d51ba6e36014dcc9f456afa419551698bd714ced1232aa11396ac5b2d7"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep3/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "0588a8c4362a1d628be3e22d19a4d07471549359f35b6e9c4079eb1f01b1d723"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep3/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "4054b89f2e1d5a270c721f1f124f91fdc888f99c3f46bed71e21222ee91e4c21"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep3/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "74d4a76632f070d6e55acc144515efc1554f8942b3c964c456289f95133bfa63"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep3/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "d7a8d69c4a559370603b93c1eb9a33443cbc161133c62638d3325b74dd86468f"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep3/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "65904850183d3c651efdf93f55ec14992e80b97f1519d173bf193a8c949fcb7f"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep3/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "5305f438901630e3bb7c7195c3a31e23b3fab9b4258deacd7c866b760f518415"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep3/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "ee2585ea88ca9d51be0a13ce9368e56c43d4cd8f6f3938a33fdbe9761a181b12"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep3/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "15bc31302e8e16a2c3e179d0db4e5a64cd44c9d41760c9a5ec63dad521532d1f"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep3/part_010.bin",
+          "offset": 1342177280,
+          "size": 134217728,
+          "sha256": "2bf6e588c0c8a6aaaa35d63c8c924414d1e1c311bc29fb68959053d308367504"
+        },
+        {
+          "index": 11,
+          "file": "dlc/ep3/part_011.bin",
+          "offset": 1476395008,
+          "size": 38432914,
+          "sha256": "cb5a9cb76f50cd8045d427b484c52556c7fec1d90f7404bb0fd71f2512562b86"
+        }
+      ]
+    },
+    {
+      "id": "EP8",
+      "version": 1,
+      "fileName": "EP8.s3dlc",
+      "totalBytes": 1051417201,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep8/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "32f79b4dbdc243889391bbbdd03f9d921cf9e22c080dc7c12f4d2dade9f5b7ec"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep8/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "b73e49570832e28ce13a1ff2e9f0ad4092a9d0bab9d63e7a371b0ae074142e70"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep8/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "a85d4d46442e99100dcc354418168601dcdb3ee8e77c994cabebab30ab083e17"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep8/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "ad64114746fc066a2605131f270cdfcd2ba9c49cd2067f239023566a4ceefd0f"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep8/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "060c4b92eba2e39b1ad183df713e331b9bfcd807c91d4d2fc335bbd4c227c51f"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep8/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "b1409ce8ec61af34867a543ff56ce1cb03182b9626e713ffa37e77c6572ad63c"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep8/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "969c6c72250d8da8d0e362eec0555b306fad1d18cebf229edee06274ba5eac82"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep8/part_007.bin",
+          "offset": 939524096,
+          "size": 111893105,
+          "sha256": "00b0bb1998bcb0e12e534d0f5c988c4d981ee8bd600a4de160287860abe65ce8"
+        }
+      ]
+    },
+    {
+      "id": "SP1",
+      "version": 1,
+      "fileName": "SP1.s3dlc",
+      "totalBytes": 196728253,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp1/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "096cd8ee5bd92521ff768488bb2ad0622629a8e2ea31bd1cd1f196f94ab07daa"
+        },
+        {
+          "index": 1,
+          "file": "dlc/sp1/part_001.bin",
+          "offset": 134217728,
+          "size": 62510525,
+          "sha256": "ea7b351177d099804943eb5201fa7e0624c37811989cc6af65041948cb28cf84"
+        }
+      ]
+    }
+  ]
 }
