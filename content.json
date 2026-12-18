@@ -370,6 +370,178 @@
   },
   "dlcPacks": [
     {
+      "id": "EP1",
+      "version": 1,
+      "fileName": "EP1.s3dlc",
+      "totalBytes": 1392250307,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep1/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "0f7b31b9736b7a0b81c4138a9c2c79989a62c8c45d8e8a05a5c1593cd63400a6"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep1/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "27bff1e9b88030f6b803cacd512fb60dfed620be93d322db4f672444fd1d9db3"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep1/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "22a747458862a6d2ee616585ae03acf30b243b211022843d5623876342187d48"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep1/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "422b21107fd0dbfe0fae53e39be7532896a8f911f0390a3a71a0f32e95fbba57"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep1/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "fc7d0534507aaf711926a8f0989c949231fe83f3f2adc3304b8b3f006254e380"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep1/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "415c58d0c17b335ea2d1a3f8348686fc38aeb19af951534664a03e06baf85ec1"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep1/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "483008abd2aa07f0f1416378172d777752843a0ff939f83b3bd8eb66f75ac4cf"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep1/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "20c6b7d6d466155c74be9677371e9c1569cb00eade78a4a6089117842ab2199e"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep1/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "17fcb0d575de04d5a53ee4e98ae7141d67924e8b7095dfe0141cd3a8b761e5f5"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep1/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "0397b04614db3c53225208c01763ea2be0abf383a7e67e9f65c4165fe63f86d3"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep1/part_010.bin",
+          "offset": 1342177280,
+          "size": 50073027,
+          "sha256": "46ca9b7dc383f304251c85b1676aad2fb4e81343c96f9907fcbd2aa5c5af4851"
+        }
+      ]
+    },
+    {
+      "id": "EP2",
+      "version": 1,
+      "fileName": "EP2.s3dlc",
+      "totalBytes": 1391964601,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep2/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "6f930292ab23787959166397edc7fdac900cd03af53e9d233d6019f8bb126a25"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep2/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "612b7917472978960ede3c3d12058238b369ffc0e6d29454290ad94e9d0c19e3"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep2/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "d6884a671406b078fb2a8b233b00ff5b8fc92e85d2592ee419a80e94e136eeed"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep2/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "81035e316d0a6280099261874eab7410aeb56b1fa8b77d12e0d4f941f6c62e2e"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep2/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "a9bc64b50754339bf188048fa0e5c375be29191141397f651f5191aeef3dd7c7"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep2/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "3ff2376f59a90a5e6ed90bd0145af942f434016b37d510cd9ec9b421fbd56def"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep2/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "60708f53deff4a77052d1a30890fc8d984c694c8602fa4b17af35663e92def7e"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep2/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "882feab3622a7c4ae6cfb0c7aa3784db0d7c11b9a2640939ab9a8257b7147c7b"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep2/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "47a7b08d35145e03c98412c702891c2115ae71c92ff7e7c4b0bd7d87fe3180a7"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep2/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "c6b7d3395f6d547f6aff0c10995b692c4af8a1c0a00cf56ba6f9f7536f37a799"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep2/part_010.bin",
+          "offset": 1342177280,
+          "size": 49787321,
+          "sha256": "22aca02cc17270dd957a59e23692089bf8172495fd1fedce713c7c44aeaaed29"
+        }
+      ]
+    },
+    {
       "id": "EP3",
       "version": 1,
       "fileName": "EP3.s3dlc",
@@ -463,6 +635,371 @@
       ]
     },
     {
+      "id": "EP4",
+      "version": 1,
+      "fileName": "EP4.s3dlc",
+      "totalBytes": 1009201450,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep4/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "a2c1c7d97568e13942a17ea6f356a68e14c05c0b1e045de5414de6a4184a82d3"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep4/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "077f5a0448b4d2cdd5c8fe4faa4f9812c5db9c3d2840a3008a26e4e586c580a3"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep4/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "22a223b43d3dcac6b556e9a75914016ab0732dd1e2c05269d3fe6a2c1125d3b0"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep4/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "744a9abc21394d20a74e3940ff51b4a69565f2b1765cd68c45d3c77d085ee5e9"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep4/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "2be9bf293c13b724e5a5f3e9ba035716c5eb8e84c597f7a33e05e7c45e847ca4"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep4/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "f88a2d5800db6a25da3a566bc1185ff2ac7c2404443c2d0a685af4e9f798fbe6"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep4/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "7f10726e79c93688047d81f10a95b0b1b273139da9bc398f64dadd709b144777"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep4/part_007.bin",
+          "offset": 939524096,
+          "size": 69677354,
+          "sha256": "6504f401709e2b155f5899cf748a9b2ef90d1dda53fbad14c18cc242b5a1eff2"
+        }
+      ]
+    },
+    {
+      "id": "EP5",
+      "version": 1,
+      "fileName": "EP5.s3dlc",
+      "totalBytes": 2341204060,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep5/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "c56b5a35f1ccce5164b52816133e10ff7c8a31fff2ed730bb1598fa2827edc5c"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep5/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "de09a940d0248f06c5a0634a47324c0a71e2ab30df72d781e01922d69e68473c"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep5/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "f42ffb7b29351e493483630bc67a277a6f8eaa936b1f577f4316466be8851d46"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep5/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "f4fdb9897aa63ef382aa4c91c4499ec6a7532d94e4d78186686ce5729caa0b8d"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep5/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "88559f96d2b396aabab7c56b4015ec4b3e327d4d74d07237b64dfcd1b0813a72"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep5/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "b9f261ee93ab78f012810b6ee20d8f14999645eb43d12acb76627908ae9b318f"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep5/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "52be9376c3d0cac9b415ff33bca7eea8ee6b99aefb9ca636fdc6f8e340de6eeb"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep5/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "c7680d8006ed79e614a1edcf1d8b1d25fd49b5e9020d16ee91757e9930392a51"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep5/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "e43c9140e4a8741c7d15c53164844dbd6630f760dca0d697fc9c9f83c555bfa1"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep5/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "10a5145e582f088fe0bd2af136551e2c3af794d5e00cd8a8bb43b128987424c2"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep5/part_010.bin",
+          "offset": 1342177280,
+          "size": 134217728,
+          "sha256": "403825f59f14ebacb3f6a0371fde7b641897b92bb70918dffa6b2a59c1f9c5d7"
+        },
+        {
+          "index": 11,
+          "file": "dlc/ep5/part_011.bin",
+          "offset": 1476395008,
+          "size": 134217728,
+          "sha256": "a247ff1aa6663e192d0b5c0e618128e9c8ce1257690d41d07706eca44f1d162b"
+        },
+        {
+          "index": 12,
+          "file": "dlc/ep5/part_012.bin",
+          "offset": 1610612736,
+          "size": 134217728,
+          "sha256": "d521c6904a72b5fe6835a708c5e9ca2920a4601d265aad4e8a9cfb0552bd175e"
+        },
+        {
+          "index": 13,
+          "file": "dlc/ep5/part_013.bin",
+          "offset": 1744830464,
+          "size": 134217728,
+          "sha256": "32d4fa14f1e6ac186d73bc664058eb111221d2ff8342dc558028e7ac1d059348"
+        },
+        {
+          "index": 14,
+          "file": "dlc/ep5/part_014.bin",
+          "offset": 1879048192,
+          "size": 134217728,
+          "sha256": "85e95db0b11ebdebcaee5c9fc92c8bb2e09b1a1a98ec9e75a1d1a252e972e829"
+        },
+        {
+          "index": 15,
+          "file": "dlc/ep5/part_015.bin",
+          "offset": 2013265920,
+          "size": 134217728,
+          "sha256": "e56e4e5c1d0d01e3ce0d672299f67658ce212e50c0594124ad8c13cd9341d5fe"
+        },
+        {
+          "index": 16,
+          "file": "dlc/ep5/part_016.bin",
+          "offset": 2147483648,
+          "size": 134217728,
+          "sha256": "2ca439124cc5c05f27d5bda92d72bb6003a5c512ff591ce6739fdf42acf9ec06"
+        },
+        {
+          "index": 17,
+          "file": "dlc/ep5/part_017.bin",
+          "offset": 2281701376,
+          "size": 59502684,
+          "sha256": "82f28c9c731f9d4f31d4c8e7bee67f41bcd5056239f9a25a7a80d9b09a87f68e"
+        }
+      ]
+    },
+    {
+      "id": "EP6",
+      "version": 1,
+      "fileName": "EP6.s3dlc",
+      "totalBytes": 1694957496,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep6/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "6d804553beefa3d4eee3c3a2be15f8334c8d22680f368374b338e3f0ba5a989a"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep6/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "4e89ea855cbfb1df5c26b5eb77ae8a74332b354249e58bfc589390f1e2516732"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep6/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "b064b68188f9cdf312ff18aceca12af589357af0bda1a99b8950810745e1b7fe"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep6/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "d1e24a6a7ed113295e7a733b00b2174b503075773deedb13d2bd1f9a9ad8c3ed"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep6/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "30d3bc9979ba949097e7113b99a266b00ebd876fc31948903facfb88513c0778"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep6/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "51934db450f642b7cba3dfb08d4da58b57db3c28c47fe7a07f8e4cc0a59b1ee2"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep6/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "4c6383ec9c8a19395c99401b7b5944aef8c0c67a5b81e1ae4464f0f1ff3bbb0a"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep6/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "6a753fd3e44b03f23ecf0839d1597c79653dd11e4add5ce1cbeb830e53b503ba"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep6/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "3951f25429c6069a509200fec555e6f7afd65bd3029316cd67f34bf47c6de4c6"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep6/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "67b2ca42136ee73e2bf8855899838a3d8668e4f115c85e61cf749cd7e6e03bc5"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep6/part_010.bin",
+          "offset": 1342177280,
+          "size": 134217728,
+          "sha256": "dc75a88910c216a160358b4caadea11ebb877356f61abd15d92f0974375d5904"
+        },
+        {
+          "index": 11,
+          "file": "dlc/ep6/part_011.bin",
+          "offset": 1476395008,
+          "size": 134217728,
+          "sha256": "3e46a37342443db8fd779378cf93421e2032e928d3a218a36b18e1b3b2f3480e"
+        },
+        {
+          "index": 12,
+          "file": "dlc/ep6/part_012.bin",
+          "offset": 1610612736,
+          "size": 84344760,
+          "sha256": "f6aaf6c1699088d12f95c7846fa62d99370acafdd40ad1c5cf84e17a607df164"
+        }
+      ]
+    },
+    {
+      "id": "EP7",
+      "version": 1,
+      "fileName": "EP7.s3dlc",
+      "totalBytes": 1058418141,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep7/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "bad85c48ae363438fcd736387762c920551a6e055e003663619e15326eed3ba8"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep7/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "243b0df0b98630be469b7c842f6a25c4f7fa958957c31e058fbdba411483be5a"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep7/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "9c856f5cde9d35d4f3f95f46afed54429ed8c175b7b7ac86b0ca48a90a57cace"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep7/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "473de7ac8743321b2ae6c68e24372a0f9a42c7383a9330f774a837b54764926f"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep7/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "d6de9fc6dc7e50032ec58bf0e4d868d6d22b712ca61b0b6953f2af81ce4ba254"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep7/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "38dfa2d7d966bc4cf2d43a332786913141016c905b8d9c83106e1e22edbc86a0"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep7/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "a403a60dd0c4edca2e80d97d1cbc07146a68a80eebde563ee7439c1dca431e5b"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep7/part_007.bin",
+          "offset": 939524096,
+          "size": 118894045,
+          "sha256": "ccf3bdd368d0737e5d60eea9f012a4b86b3b802b6d38a080466be515280c49f7"
+        }
+      ]
+    },
+    {
       "id": "EP8",
       "version": 1,
       "fileName": "EP8.s3dlc",
@@ -528,6 +1065,222 @@
       ]
     },
     {
+      "id": "EP9",
+      "version": 1,
+      "fileName": "EP9.s3dlc",
+      "totalBytes": 1098280389,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep9/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "87a67d1fa518c30cf961fda1bbe8854a9ee301758a028e5625bab2729a898d96"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep9/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "6cc9f94f19bac66c345ce903bf4821683de3632a278d9723e6e89decca14b269"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep9/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "eab5043695f7eae7a0e0fbfd4cdaa8ae35d4056c848353430c69628632f57b2e"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep9/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "ff6f20b86a027c4345a02c22d9b92843a22a1e1054325680d6dc1ddd650b6fae"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep9/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "c3969a32992f5aba6cb57603fadba7d09e0702fed823cc6ec685c10ab717b0e4"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep9/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "6c9668dca9a69233fff57c73ac0753b1f6028309bb35543ed55f521a33a4baf1"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep9/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "41ca2566b9e8057c2946e545e57d0f51bb3d62ff2d971759c60cd46a11a7f9a8"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep9/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "95bb9890e78b3c471503917d98f264e8f93be941423085b0f34673accc8635c7"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep9/part_008.bin",
+          "offset": 1073741824,
+          "size": 24538565,
+          "sha256": "12c248088837a387ea65b0e98035a8e019d4b6d6c2d0da38a3817c7c5d9922aa"
+        }
+      ]
+    },
+    {
+      "id": "EP10",
+      "version": 1,
+      "fileName": "EP10.s3dlc",
+      "totalBytes": 922897544,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep10/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "a2c9c7b75e2f85a2e0c9708a8bc3c56998465d87f922aba2d0ca4669c502f82d"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep10/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "0ac16f933f91cfe8d1cd4a99777af2e78a953f83aaf9de034107a74cd75be2b5"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep10/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "f49994a52f58769abbdcc6f31157af5d59bcf54914e0561b609b088b96383d07"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep10/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "a97518c46fda6418ecabefb5d826b3d21f2642eb434326de65b984530486bdd9"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep10/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "5c154896af872b84a2b64a117971d39ce8a1916bf7b6602a516ed4e960eb07cf"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep10/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "dd758a72bc37435815e71a503c21a65fb39f7344e7d854901cbaf93959452ba7"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep10/part_006.bin",
+          "offset": 805306368,
+          "size": 117591176,
+          "sha256": "d61c43998722e79b3e3c41a1f4dc76f99ace8d4c1e24b19853713d8df5e5ef09"
+        }
+      ]
+    },
+    {
+      "id": "EP11",
+      "version": 1,
+      "fileName": "EP11.s3dlc",
+      "totalBytes": 1425999808,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/ep11/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "4bc51f97fc720c0376e7e62d6875220b620a3fb9225841617dda484bd88ad189"
+        },
+        {
+          "index": 1,
+          "file": "dlc/ep11/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "a88ed6a4b0e2862f97a288aa076bef104b49056f788a47a169051a8e28a6c1b4"
+        },
+        {
+          "index": 2,
+          "file": "dlc/ep11/part_002.bin",
+          "offset": 268435456,
+          "size": 134217728,
+          "sha256": "8d1f35b98606c85b5e9f59312560cd3990839db40178d9e9f651d154d8558448"
+        },
+        {
+          "index": 3,
+          "file": "dlc/ep11/part_003.bin",
+          "offset": 402653184,
+          "size": 134217728,
+          "sha256": "ea39a1dc016a7084339f1a8b7990c9419d45935aa1908c443c806dcbb6a6f85a"
+        },
+        {
+          "index": 4,
+          "file": "dlc/ep11/part_004.bin",
+          "offset": 536870912,
+          "size": 134217728,
+          "sha256": "8fdb0c58582a7fea6ea9114a17ba710a9c49598acb2e7a747c4d9145703cbc8d"
+        },
+        {
+          "index": 5,
+          "file": "dlc/ep11/part_005.bin",
+          "offset": 671088640,
+          "size": 134217728,
+          "sha256": "2c2a87a5ad0c06ecbeaefbaf0490962879c747ceceb9a8f0f790bf05ce2001eb"
+        },
+        {
+          "index": 6,
+          "file": "dlc/ep11/part_006.bin",
+          "offset": 805306368,
+          "size": 134217728,
+          "sha256": "dd7062692cdb28eff2499dedb444a722ef0b3b3c0bc4cda254cc9043ca5afdc4"
+        },
+        {
+          "index": 7,
+          "file": "dlc/ep11/part_007.bin",
+          "offset": 939524096,
+          "size": 134217728,
+          "sha256": "b37cccf4bf96783ad282f3c99cf9a3fbb67bdf72f458a4888ffdfdcd07177547"
+        },
+        {
+          "index": 8,
+          "file": "dlc/ep11/part_008.bin",
+          "offset": 1073741824,
+          "size": 134217728,
+          "sha256": "21fd88ab3b067ad3535141f00e330c6d73272f6e8667e4e2c9e94a39fba106b2"
+        },
+        {
+          "index": 9,
+          "file": "dlc/ep11/part_009.bin",
+          "offset": 1207959552,
+          "size": 134217728,
+          "sha256": "27adfbcb9320dc0b552c5e458521ae4760cbda51263d83991d113bc3a0e411ac"
+        },
+        {
+          "index": 10,
+          "file": "dlc/ep11/part_010.bin",
+          "offset": 1342177280,
+          "size": 83822528,
+          "sha256": "2033f299153df05f54f8f9d16c6a0bccf38b2348b762c1ba44d3e6c397633f90"
+        }
+      ]
+    },
+    {
       "id": "SP1",
       "version": 1,
       "fileName": "SP1.s3dlc",
@@ -547,6 +1300,155 @@
           "offset": 134217728,
           "size": 62510525,
           "sha256": "ea7b351177d099804943eb5201fa7e0624c37811989cc6af65041948cb28cf84"
+        }
+      ]
+    },
+    {
+      "id": "SP2",
+      "version": 1,
+      "fileName": "SP2.s3dlc",
+      "totalBytes": 161324362,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp2/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "2b853303a4e89b8326432e26a084560d3c82fbde1fb3e8b9f847e15b342bfad8"
+        },
+        {
+          "index": 1,
+          "file": "dlc/sp2/part_001.bin",
+          "offset": 134217728,
+          "size": 27106634,
+          "sha256": "2346a5d92d0d0f44f956f178940626b893be036aca172927c5d8ae07f22529e8"
+        }
+      ]
+    },
+    {
+      "id": "SP3",
+      "version": 1,
+      "fileName": "SP3.s3dlc",
+      "totalBytes": 116366919,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp3/part_000.bin",
+          "offset": 0,
+          "size": 116366919,
+          "sha256": "8bea4b3082a9c7630f02beec780615aff968b1f7729825ddcd9952357556a0fd"
+        }
+      ]
+    },
+    {
+      "id": "SP4",
+      "version": 1,
+      "fileName": "SP4.s3dlc",
+      "totalBytes": 119336114,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp4/part_000.bin",
+          "offset": 0,
+          "size": 119336114,
+          "sha256": "2282d167e1cf949c90410894fa015aef9efc264d61a371015dba2d55f23a5b6a"
+        }
+      ]
+    },
+    {
+      "id": "SP5",
+      "version": 1,
+      "fileName": "SP5.s3dlc",
+      "totalBytes": 100018843,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp5/part_000.bin",
+          "offset": 0,
+          "size": 100018843,
+          "sha256": "19794efede442b7e41649a9529c81a469116c74c4cf683625c0b09b892499ffc"
+        }
+      ]
+    },
+    {
+      "id": "SP6",
+      "version": 1,
+      "fileName": "SP6.s3dlc",
+      "totalBytes": 127183846,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp6/part_000.bin",
+          "offset": 0,
+          "size": 127183846,
+          "sha256": "56eed55c8dee7e7ac66c0e07620ee5578d3be2275203e5f2d4879d5ebb2e4539"
+        }
+      ]
+    },
+    {
+      "id": "SP7",
+      "version": 1,
+      "fileName": "SP7.s3dlc",
+      "totalBytes": 87390124,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp7/part_000.bin",
+          "offset": 0,
+          "size": 87390124,
+          "sha256": "b2c48e8e83718f345f5dcbcc6ca511df8de0712142cc17c9933571f4ee2b128e"
+        }
+      ]
+    },
+    {
+      "id": "SP8",
+      "version": 1,
+      "fileName": "SP8.s3dlc",
+      "totalBytes": 116564334,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp8/part_000.bin",
+          "offset": 0,
+          "size": 116564334,
+          "sha256": "1ef1fc984426eda1fdd74cd0d2f4e6d0850aabd4e3fe2aabaf3cda17ab68d702"
+        }
+      ]
+    },
+    {
+      "id": "SP9",
+      "version": 1,
+      "fileName": "SP9.s3dlc",
+      "totalBytes": 268592154,
+      "chunkSize": 134217728,
+      "chunks": [
+        {
+          "index": 0,
+          "file": "dlc/sp9/part_000.bin",
+          "offset": 0,
+          "size": 134217728,
+          "sha256": "13d228b7bd0f029af177a0e2929aab539d02d7a306dc0b1fd06f7769d59dc5ac"
+        },
+        {
+          "index": 1,
+          "file": "dlc/sp9/part_001.bin",
+          "offset": 134217728,
+          "size": 134217728,
+          "sha256": "406752cd432ecbe25092699326077927226aeab3493bb11c2ae9b31f5143f1b6"
+        },
+        {
+          "index": 2,
+          "file": "dlc/sp9/part_002.bin",
+          "offset": 268435456,
+          "size": 156698,
+          "sha256": "3debf3d2efbf1a6c5a551aa0d757971c7599620d73dd4c299755cdf37da10de8"
         }
       ]
     }
