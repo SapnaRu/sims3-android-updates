@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 21,
-  "versionName": "0.2.1-alpha",
-  "publishedAt": "2026-12-18T22:16:34Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.2.1-alpha/s3port-0.2.1-alpha-arm64.apk",
+  "versionCode": 23,
+  "versionName": "0.3.0-alpha",
+  "publishedAt": "2026-12-19T16:27:00Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.0-alpha/s3port-0.3.0-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.2.1-alpha",
-  "sha256": "9eff247b90c1897cd2719450dc153a309b49d2fe571ddeb9db2fc8fbd000b802",
-  "sizeBytes": 60140282,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.3.0-alpha",
+  "sha256": "9386440a7cdae8946dc27f76b0576664c943efc526ab71f952950d50cf1fcd52",
+  "sizeBytes": 60271427,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Снижена базовая скорость камеры на 30% (2-пальцевый сдвиг, камера 1 пальцем, режим ПКМ и вращение) с более мягкой инерцией\n- Вращение камеры двумя пальцами теперь также регулируется настройкой «Скорость камеры» (Медл. / Норм. / Быстр.)",
-  "notesEn": "- Lowered base camera pan and orbit speed by 30% with softer inertia decay\n- Two-finger camera orbit now respects the Camera Sensitivity setting (Slow / Normal / Fast)",
-  "notes": "- Снижена базовая скорость камеры на 30% (2-пальцевый сдвиг, камера 1 пальцем, режим ПКМ и вращение) с более мягкой инерцией\n- Вращение камеры двумя пальцами теперь также регулируется настройкой «Скорость камеры» (Медл. / Норм. / Быстр.)"
+  "notesRu": "- P2P-ускорение загрузок (как торрент): скачивание игры и дополнений от других игроков с подстраховкой от сервера, честная раздача только по Wi-Fi и выключение в 1 тап\n- Крупная оптимизация движка: ускорен рендер (Vulkan/GLES), снижена нагрузка на память, быстрее текстуры, звук и сохранения\n- Полностью новый лаунчер: 5 удобных вкладок, быстрый старт, менеджер сохранений и бэкапов (защита от Ошибки 12), мастер починки и проверка целостности игры (CRC32)\n- Удобнее в самой игре: плавающая клавиатура, «Книга читов» в 1 нажатие, наклон камеры, правый клик двумя пальцами, гид по жестам и подтверждение выхода\n- Больше стабильности: защита от вылетов из-за битых PNG/архивов, индикатор запаса памяти и живая загрузка сервера",
+  "notesEn": "- Hybrid P2P download acceleration (torrent-like): download game & DLCs from peers with origin-server fallback, transparent Wi-Fi-only seeding, and 1-tap toggle back to server-only mode\n- Deep engine optimization: Vulkan/GLES TBDR renderer, 32-bit VA memory relief, faster TexCache/readcache, audio, and save coherency\n- Brand-new launcher UI: 5 tabs, instant cold start, interactive Save & Backup Manager (Error 12 protection), Quick Repair Wizard, and CRC32 archive verifier\n- Better in-game UX: floating translucent keyboard, 1-tap Cheat Book, camera pitch, 2-finger right click, gesture guide, and exit save confirmation\n- Stability & telemetry: crash guard for corrupt PNGs, unified Memory Budget meter, and live server load status",
+  "notes": "- P2P-ускорение загрузок (как торрент): скачивание игры и дополнений от других игроков с подстраховкой от сервера, честная раздача только по Wi-Fi и выключение в 1 тап\n- Крупная оптимизация движка: ускорен рендер (Vulkan/GLES), снижена нагрузка на память, быстрее текстуры, звук и сохранения\n- Полностью новый лаунчер: 5 удобных вкладок, быстрый старт, менеджер сохранений и бэкапов (защита от Ошибки 12), мастер починки и проверка целостности игры (CRC32)\n- Удобнее в самой игре: плавающая клавиатура, «Книга читов» в 1 нажатие, наклон камеры, правый клик двумя пальцами, гид по жестам и подтверждение выхода\n- Больше стабильности: защита от вылетов из-за битых PNG/архивов, индикатор запаса памяти и живая загрузка сервера"
 }
