@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 23,
-  "versionName": "0.3.0-alpha",
-  "publishedAt": "2026-12-19T16:27:00Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.0-alpha/s3port-0.3.0-alpha-arm64.apk",
+  "versionCode": 24,
+  "versionName": "0.3.1-alpha",
+  "publishedAt": "2026-12-19T17:39:00Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.1-alpha/s3port-0.3.1-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.3.0-alpha",
-  "sha256": "9386440a7cdae8946dc27f76b0576664c943efc526ab71f952950d50cf1fcd52",
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.3.1-alpha",
+  "sha256": "34cc64affc53dea74f1380f6d1bd00de1a55c8aacc6250ce6c11ccd675f38a31",
   "sizeBytes": 60271427,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- P2P-ускорение загрузок (как торрент): скачивание игры и дополнений от других игроков с подстраховкой от сервера, честная раздача только по Wi-Fi и выключение в 1 тап\n- Крупная оптимизация движка: ускорен рендер (Vulkan/GLES), снижена нагрузка на память, быстрее текстуры, звук и сохранения\n- Полностью новый лаунчер: 5 удобных вкладок, быстрый старт, менеджер сохранений и бэкапов (защита от Ошибки 12), мастер починки и проверка целостности игры (CRC32)\n- Удобнее в самой игре: плавающая клавиатура, «Книга читов» в 1 нажатие, наклон камеры, правый клик двумя пальцами, гид по жестам и подтверждение выхода\n- Больше стабильности: защита от вылетов из-за битых PNG/архивов, индикатор запаса памяти и живая загрузка сервера",
-  "notesEn": "- Hybrid P2P download acceleration (torrent-like): download game & DLCs from peers with origin-server fallback, transparent Wi-Fi-only seeding, and 1-tap toggle back to server-only mode\n- Deep engine optimization: Vulkan/GLES TBDR renderer, 32-bit VA memory relief, faster TexCache/readcache, audio, and save coherency\n- Brand-new launcher UI: 5 tabs, instant cold start, interactive Save & Backup Manager (Error 12 protection), Quick Repair Wizard, and CRC32 archive verifier\n- Better in-game UX: floating translucent keyboard, 1-tap Cheat Book, camera pitch, 2-finger right click, gesture guide, and exit save confirmation\n- Stability & telemetry: crash guard for corrupt PNGs, unified Memory Budget meter, and live server load status",
-  "notes": "- P2P-ускорение загрузок (как торрент): скачивание игры и дополнений от других игроков с подстраховкой от сервера, честная раздача только по Wi-Fi и выключение в 1 тап\n- Крупная оптимизация движка: ускорен рендер (Vulkan/GLES), снижена нагрузка на память, быстрее текстуры, звук и сохранения\n- Полностью новый лаунчер: 5 удобных вкладок, быстрый старт, менеджер сохранений и бэкапов (защита от Ошибки 12), мастер починки и проверка целостности игры (CRC32)\n- Удобнее в самой игре: плавающая клавиатура, «Книга читов» в 1 нажатие, наклон камеры, правый клик двумя пальцами, гид по жестам и подтверждение выхода\n- Больше стабильности: защита от вылетов из-за битых PNG/архивов, индикатор запаса памяти и живая загрузка сервера"
+  "notesRu": "- Исправлены баги текстов и UI-шрифтов: сохраняется содержимое атласа глифов и динамических текстур при дозаписи новых букв, починены текстурные матрицы 2D-интерфейса\n- Исправлены заикания, отставание и хрипы звука: убрано удержание кванта фоновыми потоками и включён реальный приоритет для аудиопотока DirectSound (100% в реальном времени, 0 xruns)",
+  "notesEn": "- Fixed missing/garbled text and UI font glyph atlases: preserve managed/dynamic texture lock contents across incremental updates and fix 2D UI post-transform texture matrices\n- Fixed audio stuttering/lagging/looping: removed background worker machine-slice hogging and enabled real-time urgent priority for the DirectSound producer thread (100% real-time, 0 xruns)",
+  "notes": "- Исправлены баги текстов и UI-шрифтов: сохраняется содержимое атласа глифов и динамических текстур при дозаписи новых букв, починены текстурные матрицы 2D-интерфейса\n- Исправлены заикания, отставание и хрипы звука: убрано удержание кванта фоновыми потоками и включён реальный приоритет для аудиопотока DirectSound (100% в реальном времени, 0 xruns)"
 }
