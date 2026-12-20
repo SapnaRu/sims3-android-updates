@@ -6,11 +6,11 @@
 - Telegram-канал проекта: https://t.me/Sims_android
 - Чат порта (помощь и общение): https://t.me/+0W4H1gYBPCc2ZGNi
 
-## Актуальная версия: `v0.3.2-alpha` (код `27`)
+## Актуальная версия: `v0.3.2-alpha` (код `28`)
 
-- **APK (обновление поверх установленной игры, OBB и сохранения не затираются):** [Скачать s3port-0.3.2-alpha-arm64.apk (74.94 МБ)](https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.2-alpha/s3port-0.3.2-alpha-arm64.apk)
+- **APK (обновление поверх установленной игры, OBB и сохранения не затираются):** [Скачать s3port-0.3.2-alpha-arm64.apk (74.95 МБ)](https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.2-alpha/s3port-0.3.2-alpha-arm64.apk)
 - **Страница релиза:** https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.3.2-alpha
-- **SHA-256:** `97fd33f4b4d7bac7e92698335dcd390923eed691aabdf64c752aba1e55031d30`
+- **SHA-256:** `db416fdf597e1b9239ca7916bfcc6368f22f2f6fd54bc018452a275728e2ef37`
 
 ### Что нового в `0.3.2 альфа`
 
