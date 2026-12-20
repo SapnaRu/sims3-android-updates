@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 25,
+  "versionCode": 26,
   "versionName": "0.3.2-alpha",
-  "publishedAt": "2026-12-20T01:54:00Z",
+  "publishedAt": "2026-12-20T02:15:00Z",
   "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.3.2-alpha/s3port-0.3.2-alpha-arm64.apk",
   "mirrorApkUrls": [],
   "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.3.2-alpha",
-  "sha256": "bec97b96606b4550621ec7838fca8c9084e356c1ea7b75330ce4f8fb8c418d2c",
-  "sizeBytes": 60328771,
+  "sha256": "e656fb5fbae7758122b256bd9a518699a9e0f9bf1cee3d24cabefcc4660fca4c",
+  "sizeBytes": 78576280,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- P2P-загрузка 2.0: быстрый STUN для РФ, равномерная раздача базы (включая .xapk) и всех DLC, исправлены откат процентов и зависание на 99%\n- Полная переработка графики: все 11 внутриигровых параметров Sims 3 с двусторонней синхронизацией Options.ini + AMD FSR 1.0, FXAA и UI FSR\n- Новый 6-этапный тест производительности (~2 сек): CPU, 3D GPU, тени/отражения TBDR RTT, скорость ОЗУ, накопитель и нагрев с точным подбором всех настроек\n- Красивый статус обновления вверху «Главной», окно обновления при нажатии «ИГРАТЬ» и понятные кнопки «Отправить логи»",
-  "notesEn": "- P2P Swarm 2.0: fast parallel STUN + NAT keepalive, balanced base (.obb/.xapk) & DLC seeding, zero progress rollbacks, and 99% Endgame completion fix\n- Full Graphics Overhaul: all 11 in-game Sims 3 Options.ini settings with true 2-way sync + native AMD FSR 1.0, FXAA & UI FSR\n- Pro 6-stage hardware benchmark (~2s): CPU, 3D GPU, TBDR shadow/reflection RTT, RAM bandwidth, storage I/O & thermal stability with per-knob auto-tuning\n- Sleek top update status bar on Home, pre-play update prompt, and clear Send Logs labels",
-  "notes": "- P2P-загрузка 2.0: быстрый STUN для РФ, равномерная раздача базы (включая .xapk) и всех DLC, исправлены откат процентов и зависание на 99%\n- Полная переработка графики: все 11 внутриигровых параметров Sims 3 с двусторонней синхронизацией Options.ini + AMD FSR 1.0, FXAA и UI FSR\n- Новый 6-этапный тест производительности (~2 сек): CPU, 3D GPU, тени/отражения TBDR RTT, скорость ОЗУ, накопитель и нагрев с точным подбором всех настроек\n- Красивый статус обновления вверху «Главной», окно обновления при нажатии «ИГРАТЬ» и понятные кнопки «Отправить логи»"
+  "notesRu": "- P2P-загрузка 2.0: быстрый STUN для РФ, равномерная раздача базы (включая .xapk) и всех DLC, исправлены откат процентов и зависание на 99%\n- Полная переработка графики: все 11 внутриигровых параметров Sims 3 с двусторонней синхронизацией Options.ini + AMD FSR 1.0, FXAA и UI FSR\n- Новый 6-этапный тест производительности (~2 сек): CPU, 3D GPU, тени/отражения TBDR RTT, скорость ОЗУ, накопитель и нагрев с точным подбором всех настроек\n- Красивый статус обновления вверху «Главной», окно обновления при нажатии «ИГРАТЬ» и понятные кнопки «Отправить логи»\n- Штатная упаковка libsims3.so без динамической загрузки кода (исправление ложных срабатываний Google Play Protect) + переход на «Чат порта» в Telegram",
+  "notesEn": "- P2P Swarm 2.0: fast parallel STUN + NAT keepalive, balanced base (.obb/.xapk) & DLC seeding, zero progress rollbacks, and 99% Endgame completion fix\n- Full Graphics Overhaul: all 11 in-game Sims 3 Options.ini settings with true 2-way sync + native AMD FSR 1.0, FXAA & UI FSR\n- Pro 6-stage hardware benchmark (~2s): CPU, 3D GPU, TBDR shadow/reflection RTT, RAM bandwidth, storage I/O & thermal stability with per-knob auto-tuning\n- Sleek top update status bar on Home, pre-play update prompt, and clear Send Logs labels\n- Standard lib/arm64-v8a packaging for libsims3.so (eliminates DCL / Play Protect false positives) + updated Telegram Port Chat link",
+  "notes": "- P2P-загрузка 2.0: быстрый STUN для РФ, равномерная раздача базы (включая .xapk) и всех DLC, исправлены откат процентов и зависание на 99%\n- Полная переработка графики: все 11 внутриигровых параметров Sims 3 с двусторонней синхронизацией Options.ini + AMD FSR 1.0, FXAA и UI FSR\n- Новый 6-этапный тест производительности (~2 сек): CPU, 3D GPU, тени/отражения TBDR RTT, скорость ОЗУ, накопитель и нагрев с точным подбором всех настроек\n- Красивый статус обновления вверху «Главной», окно обновления при нажатии «ИГРАТЬ» и понятные кнопки «Отправить логи»\n- Штатная упаковка libsims3.so без динамической загрузки кода (исправление ложных срабатываний Google Play Protect) + переход на «Чат порта» в Telegram"
 }
