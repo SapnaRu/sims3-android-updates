@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 31,
-  "versionName": "0.4.1",
-  "publishedAt": "2026-12-20T13:40:00Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.4.1/Simchao-0.4.1-arm64.apk",
+  "versionCode": 32,
+  "versionName": "0.4.2",
+  "publishedAt": "2026-12-20T14:01:00Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.4.2/Simchao-0.4.2-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.4.1",
-  "sha256": "c58402c679ef79b64daf67837d6fbfbb56619f08a118241e0795cc6afc2fde2e",
-  "sizeBytes": 78629528,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.4.2",
+  "sha256": "5ae566c046a28d5c44e3df2404d3d85ff266e52f3ac1df7e1c390c3c0bf24a12",
+  "sizeBytes": 78625432,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в верхнем меню игры (настройка больше не слетает)\n- Сохранены все улучшения 0.4: точный тач при смене масштаба интерфейса, книга читов, напоминания о сохранении, настройки звука в лаунчере, исправление режима фото и тёмных цветов на GLES",
-  "notesEn": "- Restored classic camera controls: 'Pan camera with 1 finger' switch in Launcher and '✋ Camera / 👆 Cursor' toggle in top HUD (setting no longer resets)\n- Keeps all 0.4 fixes and features: accurate touch with UI-only scaling, Cheat Book, save reminders, Launcher audio settings, Photo/Sketch mode and GLES dark colors fixes",
-  "notes": "- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в верхнем меню игры (настройка больше не слетает)\n- Сохранены все улучшения 0.4: точный тач при смене масштаба интерфейса, книга читов, напоминания о сохранении, настройки звука в лаунчере, исправление режима фото и тёмных цветов на GLES"
+  "notesRu": "- Немного быстрее загрузка при большом количестве дополнений и модов (больше кэш чтения на телефонах с 12+ ГБ ОЗУ)\n- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в игре",
+  "notesEn": "- Slightly faster loading with many expansion packs and mods (larger read cache on 12+ GB RAM phones)\n- Restored classic camera controls: 'Pan camera with 1 finger' switch in Launcher and '✋ Camera / 👆 Cursor' toggle in game",
+  "notes": "- Немного быстрее загрузка при большом количестве дополнений и модов (больше кэш чтения на телефонах с 12+ ГБ ОЗУ)\n- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в игре"
 }
