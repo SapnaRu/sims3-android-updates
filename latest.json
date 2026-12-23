@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 238,
-  "versionName": "0.5.1-alpha",
-  "publishedAt": "2026-12-23T06:27:28Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.5.1-alpha/Simchao-0.5.1-alpha-arm64.apk",
+  "versionCode": 239,
+  "versionName": "0.5.2-alpha",
+  "publishedAt": "2026-12-23T15:56:23Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.5.2-alpha/Simchao-0.5.2-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.5.1-alpha",
-  "sha256": "07fff75ddabeae066dc9c098023a4cba220a9a26dff9bb805e85193c3dfdfd41",
-  "sizeBytes": 78920805,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.5.2-alpha",
+  "sha256": "e12d8accbed1b727e04cdf1d79188641a26ce28665574f92a1c2fbd680ee42ad",
+  "sizeBytes": 78924901,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Убрали анкету при отправке логов. Вы выбираете получателя, а лаунчер собирает технические сведения о вылетах и производительности без полных журналов.\n- Предупреждение в игре появляется только при высокой тепловой нагрузке по данным Android. В результатах теста отдельно указан пик за время замера.",
-  "notesEn": "- Share crash and performance diagnostics without a questionnaire or raw logs. You choose the recipient.\n- The game now warns only when Android reports severe or higher thermal status. Benchmark results label the peak during the test.",
-  "notes": "- Убрали анкету при отправке логов. Вы выбираете получателя, а лаунчер собирает технические сведения о вылетах и производительности без полных журналов.\n- Предупреждение в игре появляется только при высокой тепловой нагрузке по данным Android. В результатах теста отдельно указан пик за время замера."
+  "notesRu": "- Исправили потерю уже отрисованных букв при частичном обновлении текстуры шрифта.\n- Отключили на Mali в OpenGL ES замер времени GPU, связанный с двумя вылетами. Замеры FPS и CPU сохранены.\n- В диагностике теперь указываются модель GPU и версия драйвера, если их удалось распознать.",
+  "notesEn": "- Preserve existing glyphs across partial font texture updates.\n- Disable GPU timing queries associated with two Mali OpenGL ES crashes. FPS and CPU measurements remain available.\n- Include recognized GPU models and driver versions in shared diagnostics.",
+  "notes": "- Исправили потерю уже отрисованных букв при частичном обновлении текстуры шрифта.\n- Отключили на Mali в OpenGL ES замер времени GPU, связанный с двумя вылетами. Замеры FPS и CPU сохранены.\n- В диагностике теперь указываются модель GPU и версия драйвера, если их удалось распознать."
 }
