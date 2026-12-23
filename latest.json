@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 32,
-  "versionName": "0.4.2",
-  "publishedAt": "2026-12-20T14:01:00Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.4.2/Simchao-0.4.2-arm64.apk",
+  "versionCode": 235,
+  "versionName": "0.5-alpha",
+  "publishedAt": "2026-12-23T05:19:22Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.5-alpha/Simchao-0.5-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.4.2",
-  "sha256": "5ae566c046a28d5c44e3df2404d3d85ff266e52f3ac1df7e1c390c3c0bf24a12",
-  "sizeBytes": 78625432,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.5-alpha",
+  "sha256": "cfbbfc53f09b419ac565bca40154046da9dfe5ad6e7debb948991574fec27549",
+  "sizeBytes": 78920805,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Немного быстрее загрузка при большом количестве дополнений и модов (больше кэш чтения на телефонах с 12+ ГБ ОЗУ)\n- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в игре",
-  "notesEn": "- Slightly faster loading with many expansion packs and mods (larger read cache on 12+ GB RAM phones)\n- Restored classic camera controls: 'Pan camera with 1 finger' switch in Launcher and '✋ Camera / 👆 Cursor' toggle in game",
-  "notes": "- Немного быстрее загрузка при большом количестве дополнений и модов (больше кэш чтения на телефонах с 12+ ГБ ОЗУ)\n- Возвращено привычное управление камерой: переключатель «Двигать камеру одним пальцем» в лаунчере и кнопка «✋ Камера / 👆 Курсор» в игре"
+  "notesRu": "- Ускорили запуск лаунчера, оптимизировали работу скриптов при загрузке города и снизили нагрузку на процессор в фоне.\n- Обновили управление касаниями и панель строительства. Вещи можно передавать целыми стопками.\n- Добавили «Бутик» с подборкой от 🇰 🇪 🇹 🇷 🇮 🇳, установку модов из ZIP и групповой выбор.\n- Дополнения можно поставить в очередь. «Доброе соседство» позволяет скачивать части игры друг у друга и помогать другим игрокам.\n- Обновили автотест графики, восстановление сохранений и отправку логов.\n- На главной вас ждёт зимний подарок. Кто из 20 котиков вам достался? 💚",
+  "notesEn": "- Faster launcher startup, optimized script processing during town loading and reduced background CPU use.\n- Updated touch controls and building tools. Transfer whole stacks between Sims.\n- Browse the Boutique collection curated by 🇰 🇪 🇹 🇷 🇮 🇳, install mods from ZIP files and manage multiple mods at once.\n- Queue expansion downloads. Good Neighbors lets you download game files from other players and share with them.\n- Improved graphics benchmarking, save recovery and log sharing.\n- Open your winter gift on the home screen to meet one of 20 cats.",
+  "notes": "- Ускорили запуск лаунчера, оптимизировали работу скриптов при загрузке города и снизили нагрузку на процессор в фоне.\n- Обновили управление касаниями и панель строительства. Вещи можно передавать целыми стопками.\n- Добавили «Бутик» с подборкой от 🇰 🇪 🇹 🇷 🇮 🇳, установку модов из ZIP и групповой выбор.\n- Дополнения можно поставить в очередь. «Доброе соседство» позволяет скачивать части игры друг у друга и помогать другим игрокам.\n- Обновили автотест графики, восстановление сохранений и отправку логов.\n- На главной вас ждёт зимний подарок. Кто из 20 котиков вам достался? 💚"
 }
