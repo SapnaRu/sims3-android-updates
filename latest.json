@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "org.sims3.port",
-  "versionCode": 239,
-  "versionName": "0.5.2-alpha",
-  "publishedAt": "2026-12-23T15:56:23Z",
-  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.5.2-alpha/Simchao-0.5.2-alpha-arm64.apk",
+  "versionCode": 285,
+  "versionName": "0.6-alpha",
+  "publishedAt": "2026-12-27T05:56:47Z",
+  "apkUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/download/v0.6-alpha/Simchao-0.6-alpha-arm64.apk",
   "mirrorApkUrls": [],
-  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.5.2-alpha",
-  "sha256": "e12d8accbed1b727e04cdf1d79188641a26ce28665574f92a1c2fbd680ee42ad",
-  "sizeBytes": 78924901,
+  "releasePageUrl": "https://github.com/SapnaRu/sims3-android-updates/releases/tag/v0.6-alpha",
+  "sha256": "86cfe6fe326c77b618a47397481bba2fb6140828655fc87d7d028aa1e5096fec",
+  "sizeBytes": 73723509,
   "signingCertSha256": "83010408238fe218c690d5cce30a95ea510c21218e6ce80283da9a60347e1350",
-  "notesRu": "- Исправили потерю уже отрисованных букв при частичном обновлении текстуры шрифта.\n- Отключили на Mali в OpenGL ES замер времени GPU, связанный с двумя вылетами. Замеры FPS и CPU сохранены.\n- В диагностике теперь указываются модель GPU и версия драйвера, если их удалось распознать.",
-  "notesEn": "- Preserve existing glyphs across partial font texture updates.\n- Disable GPU timing queries associated with two Mali OpenGL ES crashes. FPS and CPU measurements remain available.\n- Include recognized GPU models and driver versions in shared diagnostics.",
-  "notes": "- Исправили потерю уже отрисованных букв при частичном обновлении текстуры шрифта.\n- Отключили на Mali в OpenGL ES замер времени GPU, связанный с двумя вылетами. Замеры FPS и CPU сохранены.\n- В диагностике теперь указываются модель GPU и версия драйвера, если их удалось распознать."
+  "notesRu": "- Умное сенсорное управление по умолчанию: плавная камера, наклон двумя пальцами, вращение персонажа пальцем в CAS, зажатие портрета сима для слежения и автоматический режим правки в стройке (в настройках доступен выбор «Умный» или «Как на ПК»).\n- Заметно меньше долгих фризов и нагрева: ограничены подвисания на поиске маршрутов симов, улучшены адаптивное разрешение и стабильность рендера.\n- Обновлённый Бутик и работа с модами: новая вкладка «Симы» (71 готовый персонаж), превью для модов без иконок, проверка модов до запуска и более точная установка домов Sims3Pack с мебелью.\n- Чище интерфейс лаунчера и настройки графики, более читаемый шрифт по умолчанию, улучшенная диагностика и оптимизация APK.",
+  "notesEn": "- Smart Touch Controls enabled by default: smoother camera movement, two-finger tilt, finger rotation in CAS, Sim portrait long-press follow, and automatic edit mode in Build/Buy (switchable between Smart and PC-style).\n- Fewer long freezes and less heat: capped Sim routing stalls, improved dynamic resolution scaling and renderer stability.\n- Upgraded Boutique & Mod Manager: new Sims tab (71 ready-made Sims), generated previews for mods without icons, pre-launch mod checks, and improved Sims3Pack lot + furniture installation.\n- Streamlined launcher graphics settings, clearer default font, improved diagnostics, and optimized APK packaging.",
+  "notes": "- Умное сенсорное управление по умолчанию: плавная камера, наклон двумя пальцами, вращение персонажа пальцем в CAS, зажатие портрета сима для слежения и автоматический режим правки в стройке (в настройках доступен выбор «Умный» или «Как на ПК»).\n- Заметно меньше долгих фризов и нагрева: ограничены подвисания на поиске маршрутов симов, улучшены адаптивное разрешение и стабильность рендера.\n- Обновлённый Бутик и работа с модами: новая вкладка «Симы» (71 готовый персонаж), превью для модов без иконок, проверка модов до запуска и более точная установка домов Sims3Pack с мебелью.\n- Чище интерфейс лаунчера и настройки графики, более читаемый шрифт по умолчанию, улучшенная диагностика и оптимизация APK."
 }
